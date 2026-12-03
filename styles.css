@@ -77,6 +77,13 @@
     background-size: cover;
 }
 
+.section-4 {
+    background-image: url(./assets/vaporspace.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
 header {
     background: linear-gradient(#000000b7, #00000000);
     padding: 0% 2%;
