@@ -74,3 +74,11 @@
     font-family: "BebasNeue";
     src: url(./fonts/BebasNeue-Regular.ttf);
 }
+@font-face {
+    font-family: "ITC";
+    src: url(./fonts/ITCBold.otf);
+}
+@font-face {
+    font-family: "Typewriter";
+    src: url(./fonts/veterantypewriter.ttf);
+}
